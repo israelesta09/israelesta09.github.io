@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Israel ESTA - Développeur Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <h1><span class="highlight">ESTA</span> ISRAEL</h1>
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="accueil" class="hero">
+    <div class="hero-text">
+      <h2>Je suis <span class="highlight">Israel</span>, Développeur en devenir passionné par le web et le design !</h2>
+      <button onclick="document.getElementById('projets').scrollIntoView()">Voir mes projets</button>
+    </div>
+    <div class="hero-img">
+      <img src="devimage.jpg" alt="Développement web">
+    </div>
+  </section>
+
+  <section id="apropos">
+    <h2>À propos</h2>
+    <div class="about-container">
+      <p>Je m’appelle <span class="highlight">Israel Esta</span>, passionné par la création de sites web modernes et interactifs.</p>
+      <p>Je suis actuellement étudiant en <span class="highlight">développement web</span>, et je cherche à améliorer mes compétences en JavaScript, HTML et CSS.</p>
+      <p>J’adore transformer mes idées en projets concrets et expérimenter avec les nouvelles technologies.</p>
+      <a href="cv_israel_esta.pdf" download class="btn">Télécharger mon CV</a>
+    </div>
+  </section>
+
+  <section id="projets">
+    <h2>Mes Projets</h2>
+    <div class="projects">
+      <div class="project-card">
+        <p>Un mini-jeu interactif en JavaScript qui utilise des événements DOM.</p>
+        <p>#html, #css, #js</p>
+        <a href="#" class="btn">Voir</a>
+      </div>
+      <div class="project-card">
+        <p>Un mini-jeu interactif en JavaScript qui utilise des événements DOM.</p>
+        <p>#html, #css, #js</p>
+        <a href="#" class="btn">Voir</a>
+      </div>
+      <div class="project-card">
+        <p>Un mini-jeu interactif en JavaScript qui utilise des événements DOM.</p>
+        <p>#html, #css, #js</p>
+        <a href="#" class="btn">Voir</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="competences">
+    <h2>Mes Compétences</h2>
+    <div class="skills">
+      <div class="skills-box">
+        <h3>Soft Skills</h3>
+        <ul>
+          <li>Gestion de projet <div class="bar"><span style="width:70%"></span></div></li>
+          <li>Résolution de problème <div class="bar"><span style="width:80%"></span></div></li>
+          <li>Adaptabilité <div class="bar"><span style="width:90%"></span></div></li>
+        </ul>
+      </div>
+      <div class="skills-box">
+        <h3>Hard Skills</h3>
+        <ul>
+          <li>HTML <div class="bar"><span style="width:90%"></span></div></li>
+          <li>CSS <div class="bar"><span style="width:85%"></span></div></li>
+          <li>JavaScript <div class="bar"><span style="width:70%"></span></div></li>
+          <li>VS Code <div class="bar"><span style="width:80%"></span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Vous avez un projet en tête ?</h2>
+    <p>N’hésitez pas à me <span class="highlight">contacter</span></p>
+    <form id="contactForm">
+      <input type="text" id="prenom" placeholder="Votre prenom" required>
+      <input type="text" id="nom" placeholder="Votre nom" required>
+      <input type="text" id="sujet" placeholder="Votre sujet" required>
+      <textarea id="message" placeholder="Votre message" required></textarea>
+      <button type="submit">Envoyer</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>Designed by <span class="highlight"> Israel ESTA</span> with HTML, CSS, JS - Tous droits réservés © 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
